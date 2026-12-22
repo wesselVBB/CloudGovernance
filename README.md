@@ -27,8 +27,8 @@ De strategy fase is gefocust op de zogeheten "Strategy methodology" bestaande ui
 
 [bron](https://learn.microsoft.com/en-us/training/modules/cloud-adoption-framework/2-strategy)
 
-De eerste stap is het bepalen van je strategie, hoe ga je die migratie uitvoeren? Welke tooling heb je hierbij nodig? Dit zijn allemaal vragen die in deze stap bepaald wordt.
-De tweede stap is het bepalen van je motivaties, missies en doelen. In deze fase ga je KPI's opstoelen zodat jouw doel ook meetbaar wordt. Verder schrijf je in deze fase een doel uit, waarom wil je de migratie uitvoeren? Tot slot bepaal je een verantwoordelijkheid voor iedere stap.
-Als derde stap ga je een team opstellen, Houdt hierbij rekening met verschillende stakeholders, zoals managers, finance en security.
-In de vierde stap ga je de organisatie voorbereiden op de migratie. In deze stap zal management worden overtuigd van de migratie. daar komt stap 5, het communiceren van je strategie, ook bij kijken.
+De eerste stap is het bepalen van je strategie, hoe ga je die migratie uitvoeren? Welke tooling heb je hierbij nodig? Dit zijn allemaal vragen die in deze stap bepaald wordt.  
+De tweede stap is het bepalen van je motivaties, missies en doelen. In deze fase ga je KPI's opstoelen zodat jouw doel ook meetbaar wordt. Verder schrijf je in deze fase een doel uit, waarom wil je de migratie uitvoeren? Tot slot bepaal je een verantwoordelijkheid voor iedere stap.  
+Als derde stap ga je een team opstellen, Houdt hierbij rekening met verschillende stakeholders, zoals managers, finance en security.  
+In de vierde stap ga je de organisatie voorbereiden op de migratie. In deze stap zal management worden overtuigd van de migratie. daar komt stap 5, het communiceren van je strategie, ook bij kijken.  
 
